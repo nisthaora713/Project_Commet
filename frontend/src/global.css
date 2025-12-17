@@ -1,0 +1,1115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===================================
+   ROOT VARIABLES (Dark Theme Base)
+   =================================== */
+:root {
+    --color-bg-primary: #0f172a;
+    --color-bg-secondary: #1e293b;
+    --color-bg-tertiary: #334155;
+
+    --color-text-primary: #f8fafc;
+    --color-text-secondary: #94a3b8;
+
+    --color-accent-primary: #0ea5e9;
+    --color-accent-secondary: #10b981;
+    --color-accent-danger: #ef4444;
+}
+
+/* ===================================
+   BASE STYLES
+   =================================== */
+body {
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-primary);
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-bg-tertiary);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-text-secondary);
+}
+
+/* ===================================
+   ANT DESIGN DARK THEME OVERRIDES
+   =================================== */
+.ant-layout {
+    background: var(--color-bg-primary) !important;
+    min-height: 100vh;
+}
+
+.ant-layout-content {
+    transition: background-color 0.2s ease;
+}
+
+.ant-layout-header {
+    background: var(--color-bg-secondary) !important;
+    border-bottom: 1px solid var(--color-bg-tertiary) !important;
+}
+
+.ant-card {
+    background: var(--color-bg-secondary) !important;
+    border: 1px solid var(--color-bg-tertiary) !important;
+}
+
+.ant-card-head {
+    border-bottom: 1px solid var(--color-bg-tertiary) !important;
+    color: var(--color-text-primary) !important;
+}
+
+.ant-card:hover {
+    border-color: var(--color-accent-primary) !important;
+    box-shadow: 0 4px 16px rgba(14, 165, 233, 0.1);
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+.ant-typography {
+    color: var(--color-text-primary) !important;
+}
+
+/* ===================================
+   FORM INPUTS - LIGHT THEME (Professional Forms)
+   =================================== */
+.ant-input,
+.ant-input-password,
+.ant-input-affix-wrapper,
+.ant-input-number,
+.ant-picker,
+.ant-select-selector,
+textarea.ant-input {
+    background-color: #fff !important;
+    background: #fff !important;
+    border: 1px solid #ced4da !important;
+    border-radius: 8px !important;
+    color: #212529 !important;
+    font-size: 15px !important;
+    padding: 10px 14px !important;
+    transition: all 0.2s ease !important;
+}
+
+/* Input Wrapper */
+.ant-input-affix-wrapper {
+    padding: 0 !important;
+}
+
+.ant-input-affix-wrapper>input.ant-input {
+    padding: 10px 14px !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+}
+
+.ant-input-prefix,
+.ant-input-suffix {
+    color: #6c757d !important;
+    margin: 0 8px !important;
+}
+
+.ant-input-password-icon {
+    color: #6c757d !important;
+}
+
+.ant-input::placeholder,
+.ant-input-affix-wrapper input::placeholder {
+    color: #999 !important;
+    opacity: 1;
+}
+
+/* Hover State */
+.ant-input:hover,
+.ant-input-affix-wrapper:hover,
+.ant-input-password:hover,
+.ant-input-number:hover,
+.ant-picker:hover,
+.ant-select:hover .ant-select-selector {
+    border-color: #adb5bd !important;
+    box-shadow: none !important;
+    background-color: #fff !important;
+}
+
+/* Focus State */
+.ant-input:focus,
+.ant-input-focused,
+.ant-input-affix-wrapper-focused,
+.ant-input-number-focused,
+.ant-picker-focused,
+.ant-select-focused .ant-select-selector {
+    border-color: var(--color-accent-primary) !important;
+    box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.1) !important;
+    outline: none !important;
+    background-color: #fff !important;
+}
+
+/* Disabled State */
+.ant-input[disabled],
+.ant-input-affix-wrapper-disabled,
+.ant-input-number-disabled,
+.ant-picker-disabled,
+.ant-select-disabled .ant-select-selector {
+    background-color: #f5f5f5 !important;
+    color: #999 !important;
+    opacity: 1;
+    cursor: not-allowed;
+}
+
+/* Autofill */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 30px #fff inset !important;
+    -webkit-text-fill-color: #212529 !important;
+    background-color: #fff !important;
+    transition: background-color 5000s ease-in-out 0s !important;
+}
+
+/* Input Internals */
+.ant-input-number-input,
+.ant-picker-input input,
+.ant-select-selection-search-input {
+    background-color: #fff !important;
+    color: #212529 !important;
+}
+
+/* ===================================
+   TIMEPICKER & DATEPICKER - LIGHT THEME
+   =================================== */
+.ant-picker,
+.ant-picker-focused {
+    background: #fff !important;
+    border-color: #ced4da !important;
+}
+
+.ant-picker:hover {
+    border-color: #adb5bd !important;
+}
+
+.ant-picker-focused {
+    border-color: var(--color-accent-primary) !important;
+    box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.1) !important;
+}
+
+.ant-picker-input>input {
+    background: #fff !important;
+    color: #212529 !important;
+}
+
+/* Picker Dropdown Panel */
+.ant-picker-dropdown,
+.ant-picker-panel-container,
+.ant-picker-panel {
+    background: #fff !important;
+}
+
+.ant-picker-header {
+    background: #fff !important;
+    border-bottom: 1px solid #f0f0f0 !important;
+}
+
+.ant-picker-header button {
+    color: #212529 !important;
+}
+
+.ant-picker-content th,
+.ant-picker-content td {
+    color: #212529 !important;
+}
+
+.ant-picker-cell:hover .ant-picker-cell-inner {
+    background: #f5f5f5 !important;
+}
+
+.ant-picker-cell-in-view.ant-picker-cell-today .ant-picker-cell-inner::before {
+    border: 1px solid var(--accent-primary) !important;
+}
+
+/* Force Ant Design Card/Tabs Text White in Dark Mode */
+.ant-card-head-title,
+.ant-card-body,
+.ant-tabs-tab,
+.ant-tabs-tab-btn {
+    color: white !important;
+}
+
+.ant-card-bordered {
+    border-color: var(--bg-tertiary) !important;
+}
+
+.ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+    color: var(--accent-primary) !important;
+}
+
+.ant-list-item-meta-title {
+    color: white !important;
+}
+
+.ant-list-item-meta-description {
+    color: gray !important;
+}
+
+.ant-picker-time-panel-column {
+    background: #fff !important;
+}
+
+.ant-picker-time-panel-cell {
+    color: #212529 !important;
+}
+
+.ant-picker-time-panel-cell:hover {
+    background: #f5f5f5 !important;
+}
+
+.ant-picker-time-panel-cell-selected {
+    background: #e6f7ff !important;
+}
+
+/* ===================================
+   FORM LABELS & VALIDATION
+   =================================== */
+.ant-form-item-label>label {
+    color: #495057 !important;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.ant-form-item-label>label.ant-form-item-required::before {
+    color: var(--color-accent-danger) !important;
+}
+
+.ant-form-item-explain,
+.ant-form-item-extra {
+    color: #6c757d !important;
+}
+
+/* ===================================
+   INPUT NUMBER - DARK BRACKETS, WHITE TEXT
+   =================================== */
+.ant-input-number {
+    background: #fff !important;
+}
+
+.ant-input-number .ant-input-number-input {
+    padding: 10px 14px !important;
+    color: #000000 !important;
+    background: transparent !important;
+}
+
+.ant-input-number-handler-wrap {
+    background-color: #334155 !important;
+    border-left: 1px solid #475569 !important;
+}
+
+.ant-input-number-handler {
+    border: none !important;
+    color: #fff !important;
+}
+
+.ant-input-number-handler:hover {
+    color: #e2e8f0 !important;
+}
+
+/* ===================================
+   SELECT DROPDOWN - LIGHT THEME
+   =================================== */
+.ant-select-dropdown {
+    background-color: #fff !important;
+}
+
+.ant-select-item {
+    color: #212529 !important;
+}
+
+.ant-select-item-option-selected {
+    background-color: #e6f7ff !important;
+}
+
+.ant-select-item-option-active {
+    background: #f5f5f5 !important;
+}
+
+.ant-select .ant-select-arrow {
+    color: #6c757d !important;
+}
+
+.ant-select .ant-select-selection-item {
+    color: #212529 !important;
+}
+
+/* ===================================
+   BUTTONS
+   =================================== */
+.ant-btn-primary {
+    background-color: var(--color-accent-primary) !important;
+    color: white !important;
+}
+
+.ant-btn:hover {
+    opacity: 0.9;
+}
+
+/* ===================================
+   MODALS - DARK THEME (Main Pages)
+   =================================== */
+.ant-modal-content {
+    background-color: var(--color-bg-secondary) !important;
+    border: 1px solid var(--color-bg-tertiary) !important;
+}
+
+.ant-modal-header {
+    background-color: var(--color-bg-secondary) !important;
+    border-bottom: 1px solid var(--color-bg-tertiary) !important;
+}
+
+.ant-modal-title {
+    color: var(--color-text-primary) !important;
+}
+
+.ant-modal-close {
+    color: var(--color-text-secondary);
+}
+
+.ant-modal-close:hover {
+    color: var(--color-text-primary);
+}
+
+/* ===================================
+   SWITCH
+   =================================== */
+.ant-switch {
+    background-color: var(--color-bg-tertiary) !important;
+}
+
+.ant-switch-checked {
+    background-color: var(--color-accent-primary) !important;
+}
+
+/* ===================================
+   MENU & NAVIGATION
+   =================================== */
+.ant-menu-dark {
+    background: transparent !important;
+}
+
+/* ===================================
+   PROFESSIONAL FORM STYLES (Habit/Group/Invite)
+   =================================== */
+
+/* Habit Form Container */
+.habit-form-container {
+    display: flex;
+    min-height: 600px;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+.habit-form-sidebar {
+    width: 280px;
+    background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 40px 32px;
+    border-right: 1px solid #dee2e6;
+}
+
+.sidebar-content {
+    position: sticky;
+    top: 40px;
+}
+
+.sidebar-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #212529;
+    margin: 0 0 32px 0;
+}
+
+.step-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.step-item-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.step-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 0;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.step-icon-wrapper {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid #dee2e6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+}
+
+.step-item.active .step-icon-wrapper {
+    background: var(--color-accent-primary);
+    border-color: var(--color-accent-primary);
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+}
+
+.step-item.completed .step-icon-wrapper {
+    background: var(--color-accent-secondary);
+    border-color: var(--color-accent-secondary);
+}
+
+.step-number {
+    font-size: 18px;
+    font-weight: 700;
+    color: #6c757d;
+}
+
+.step-item.active .step-number {
+    color: white;
+}
+
+.step-item .step-icon {
+    color: white;
+}
+
+.step-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #6c757d;
+    transition: color 0.2s ease;
+}
+
+.step-item.active .step-title {
+    color: var(--color-accent-primary);
+}
+
+.step-item.completed .step-title {
+    color: var(--color-accent-secondary);
+}
+
+.step-connector {
+    width: 2px;
+    height: 24px;
+    background: #dee2e6;
+    margin-left: 19px;
+    transition: background 0.3s ease;
+}
+
+.step-connector.completed {
+    background: var(--color-accent-secondary);
+}
+
+.habit-form-content {
+    flex: 1;
+    padding: 48px 56px;
+    background: white;
+    overflow-y: auto;
+}
+
+.habit-form {
+    max-width: 600px;
+}
+
+/* Form Steps */
+.form-step {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    animation: fadeInUp 0.3s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Form Sections */
+.form-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.section-header {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #6c757d;
+    margin: 0 0 8px 0;
+    text-transform: uppercase;
+}
+
+/* Form Inputs in Professional Forms */
+.form-input,
+.form-textarea,
+.form-select .ant-select-selector,
+.form-input-number,
+.form-time-picker {
+    background: #fff !important;
+    border: 1px solid #ced4da !important;
+    border-radius: 8px !important;
+    color: #212529 !important;
+    font-size: 15px !important;
+    transition: all 0.2s ease !important;
+}
+
+.form-input:hover,
+.form-textarea:hover,
+.form-select:hover .ant-select-selector,
+.form-input-number:hover,
+.form-time-picker:hover {
+    border-color: #adb5bd !important;
+}
+
+.form-input:focus,
+.form-textarea:focus,
+.form-select.ant-select-focused .ant-select-selector,
+.form-input-number.ant-input-number-focused,
+.form-time-picker.ant-picker-focused {
+    border-color: var(--color-accent-primary) !important;
+    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1) !important;
+    outline: none !important;
+}
+
+.form-input,
+.form-input-number {
+    height: 44px !important;
+    padding: 10px 14px !important;
+}
+
+.form-textarea {
+    padding: 12px 14px !important;
+}
+
+/* Form Row - 2 Columns */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.form-item-half {
+    margin-bottom: 0 !important;
+}
+
+/* Switch Container */
+.switch-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+.switch-label-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.switch-label-group svg {
+    color: var(--color-accent-primary);
+}
+
+.switch-label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #212529;
+}
+
+.switch-description {
+    font-size: 13px;
+    color: #6c757d;
+    margin-top: 2px;
+}
+
+.reminder-time-field {
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Footer Actions */
+.form-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 48px;
+    padding-top: 32px;
+    border-top: 1px solid #e9ecef;
+}
+
+.btn-secondary {
+    background: white !important;
+    border: 1px solid #dee2e6 !important;
+    color: #495057 !important;
+    font-weight: 600 !important;
+    padding: 0 24px !important;
+    height: 44px !important;
+    border-radius: 8px !important;
+    transition: all 0.2s ease !important;
+}
+
+.btn-secondary:hover {
+    border-color: #adb5bd !important;
+    color: #212529 !important;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--color-accent-primary), #0891b2) !important;
+    border: none !important;
+    color: white !important;
+    font-weight: 600 !important;
+    padding: 0 32px !important;
+    height: 44px !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3) !important;
+    transition: all 0.2s ease !important;
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(14, 165, 233, 0.4) !important;
+}
+
+/* Modal Styling for Habit Form */
+.habit-form-modal .ant-modal-content {
+    padding: 0 !important;
+    overflow: hidden;
+}
+
+.habit-form-modal .ant-modal-body {
+    padding: 0 !important;
+}
+
+.habit-form-modal .ant-modal-close {
+    top: 20px;
+    right: 20px;
+    color: #6c757d;
+}
+
+.habit-form-modal .ant-modal-close:hover {
+    color: #212529;
+}
+
+/* Group Form - Same Design */
+.group-form-container {
+    display: flex;
+    min-height: 450px;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+.group-form-sidebar {
+    width: 260px;
+    background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 40px 24px;
+    border-right: 1px solid #dee2e6;
+}
+
+.group-form-content {
+    flex: 1;
+    padding: 48px 56px;
+    background: white;
+    overflow-y: auto;
+}
+
+.group-form {
+    max-width: 500px;
+}
+
+.group-form-modal .ant-modal-content {
+    padding: 0 !important;
+    overflow: hidden;
+}
+
+.group-form-modal .ant-modal-body {
+    padding: 0 !important;
+}
+
+.group-form-modal .ant-modal-close {
+    top: 20px;
+    right: 20px;
+    color: #6c757d;
+}
+
+.group-form-modal .ant-modal-close:hover {
+    color: #212529;
+}
+
+/* Invite Member Form */
+.invite-form-container {
+    display: flex;
+    min-height: 400px;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+.invite-form-sidebar {
+    width: 240px;
+    background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 40px 24px;
+    border-right: 1px solid #dee2e6;
+}
+
+.invite-form-content {
+    flex: 1;
+    padding: 48px 56px;
+    background: white;
+    overflow-y: auto;
+}
+
+.invite-form {
+    max-width: 450px;
+}
+
+.step-icon-active {
+    color: white;
+}
+
+.invite-member-modal .ant-modal-content {
+    padding: 0 !important;
+    overflow: hidden;
+}
+
+.invite-member-modal .ant-modal-body {
+    padding: 0 !important;
+}
+
+.invite-member-modal .ant-modal-close {
+    top: 20px;
+    right: 20px;
+    color: #6c757d;
+}
+
+.invite-member-modal .ant-modal-close:hover {
+    color: #212529;
+}
+
+/* ===================================
+   UTILITY CLASSES
+   =================================== */
+.text-secondary {
+    color: #6c757d;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.text-muted {
+    color: #999;
+}
+
+.mb-4 {
+    margin-bottom: 16px;
+}
+
+/* ===================================
+   PAGE TRANSITIONS
+   =================================== */
+.page-container {
+    animation: pagesFadeIn 0.2s ease-in;
+}
+
+@keyframes pagesFadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* ===================================
+   RESPONSIVE DESIGN
+   =================================== */
+@media (max-width: 768px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .habit-form-container,
+    .group-form-container,
+    .invite-form-container {
+        flex-direction: column;
+    }
+
+    .habit-form-sidebar,
+    .group-form-sidebar,
+    .invite-form-sidebar {
+        width: 100%;
+        padding: 24px;
+    }
+
+    .step-list {
+        flex-direction: row;
+        overflow-x: auto;
+    }
+
+    .step-connector {
+        display: none;
+    }
+
+    .habit-form-content,
+    .group-form-content,
+    .invite-form-content {
+        padding: 32px 24px;
+    }
+
+
+    /* ===================================
+   REALISTIC 3D HOURGLASS
+   =================================== */
+    .hourglass-container {
+        position: relative;
+        width: 120px;
+        height: 180px;
+        perspective: 800px;
+        transform-style: preserve-3d;
+    }
+
+    .glass-bulb {
+        position: absolute;
+        width: 100px;
+        height: 80px;
+        left: 10px;
+        background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.1) 40%, rgba(255, 255, 255, 0.05) 60%);
+        border-radius: 50% 50% 50% 50% / 10% 10% 80% 80%;
+        /* Top bulb shape approx */
+        box-shadow:
+            inset 0 0 20px rgba(255, 255, 255, 0.2),
+            0 0 15px rgba(14, 165, 233, 0.2);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        z-index: 10;
+        overflow: hidden;
+    }
+
+    .glass-bulb.top {
+        top: 10px;
+        border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    }
+
+    .glass-bulb.bottom {
+        bottom: 10px;
+        border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+    }
+
+    .glass-connector {
+        position: absolute;
+        top: 85px;
+        left: 55px;
+        width: 10px;
+        height: 10px;
+        background: rgba(255, 255, 255, 0.2);
+        z-index: 9;
+    }
+
+    /* Sand Animation */
+    .sand {
+        background: #0ea5e9;
+        /* Sky blue sand */
+        box-shadow: 0 0 10px #0ea5e9;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 90%;
+    }
+
+    .sand.top {
+        top: 0;
+        height: 100%;
+        border-radius: 0 0 50% 50%;
+        transform-origin: bottom;
+    }
+
+    .sand.bottom {
+        bottom: 0;
+        height: 0%;
+        border-radius: 50% 50% 0 0;
+        width: 100%;
+        max-width: 90px;
+    }
+
+    .sand-stream {
+        position: absolute;
+        top: 90px;
+        left: 59px;
+        width: 2px;
+        height: 80px;
+        background: rgba(14, 165, 233, 0.8);
+        box-shadow: 0 0 5px rgba(14, 165, 233, 0.8);
+        opacity: 0;
+        z-index: 5;
+    }
+
+    .sand-stream.flowing {
+        opacity: 1;
+        animation: flowPulse 0.5s infinite alternate;
+    }
+
+    @keyframes flowPulse {
+        from {
+            opacity: 0.7;
+            width: 2px;
+        }
+
+        to {
+            opacity: 1;
+            width: 3px;
+        }
+    }
+
+    /* Wooden/Metal Frame */
+    .frame-plate {
+        position: absolute;
+        width: 120px;
+        height: 10px;
+        background: linear-gradient(90deg, #334155, #475569, #334155);
+        border-radius: 4px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        z-index: 20;
+    }
+
+    .frame-plate.top {
+        top: 0;
+    }
+
+    .frame-plate.bottom {
+        bottom: 0;
+    }
+
+    .frame-pillar {
+        position: absolute;
+        width: 6px;
+        height: 180px;
+        background: linear-gradient(90deg, #1e293b, #334155, #1e293b);
+        top: 0;
+        z-index: 20;
+    }
+
+    .frame-pillar.left {
+        left: 0;
+    }
+
+    .frame-pillar.right {
+        right: 0;
+    }
+}
+
+.notification-dropdown .ant-dropdown-menu {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.notification-dropdown .ant-dropdown-menu-item {
+    color: #fff;
+    border-radius: 8px;
+    margin-bottom: 4px;
+}
+
+.notification-dropdown .ant-dropdown-menu-item:hover {
+    background-color: #334155 !important;
+}
+
+@media (max-width: 768px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===================================
+   ALIEN / SESSION MODAL STYLES
+   =================================== */
+.alien-modal .ant-modal-content {
+    background: #0f172a !important;
+    /* Dark Blue Background */
+    border: 1px solid #334155 !important;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.5) !important;
+    border-radius: 24px !important;
+    overflow: hidden !important;
+}
+
+/* Ensure Close Button is Visible on Dark Modals */
+.alien-modal .ant-modal-close,
+.ant-modal-close {
+    background-color: #ef4444 !important;
+    /* RED BOX */
+    color: white !important;
+    top: -15px !important;
+    /* Move it slightly out or to the corner */
+    right: -15px !important;
+    width: 32px !important;
+    height: 32px !important;
+    border-radius: 6px !important;
+    /* Slight rounded corners */
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    opacity: 1 !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3) !important;
+    border: 2px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.alien-modal .ant-modal-close:hover,
+.ant-modal-close:hover {
+    background-color: #dc2626 !important;
+    /* Darker Red on Hover */
+    color: #ffffff !important;
+    transform: scale(1.1);
+}
