@@ -9,7 +9,8 @@ interface Habit {
     _id: string;
     title: string;
     description: string;
-    frequency: string;
+    frequency: 'daily' | 'weekly' | 'monthly';
+    priority: 'LOW' | 'MEDIUM' | 'HIGH';
     targetDuration?: number;
     completedDates?: string[];
     streak?: number;
